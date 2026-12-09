@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare Information Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f9fc;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #087e8b;
+            color: white;
+            padding: 20px 8%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #05616d;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        /* Home */
+        .home {
+            background: linear-gradient(to right, #087e8b, #49b8c4);
+            color: white;
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .home h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .home p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: white;
+            color: #087e8b;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Common sections */
+        section {
+            padding: 50px 8%;
+        }
+
+        .title {
+            text-align: center;
+            color: #087e8b;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        /* About */
+        .about {
+            text-align: center;
+            line-height: 1.8;
+        }
+
+        /* Services */
+        .services {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .card {
+            background-color: white;
+            width: 230px;
+            padding: 25px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card h3 {
+            color: #087e8b;
+            margin: 15px 0;
+        }
+
+        .emoji {
+            font-size: 45px;
+        }
+
+        .card p {
+            line-height: 1.6;
+        }
+
+        /* Doctors */
+        .doctors {
+            background-color: #e8f5f7;
+        }
+
+        /* Health tips */
+        .tips {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .tip {
+            background-color: white;
+            padding: 20px;
+            border-left: 5px solid #087e8b;
+            box-shadow: 0 2px 8px #ddd;
+        }
+
+        .tip h3 {
+            color: #087e8b;
+            margin-bottom: 10px;
+        }
+
+        /* Appointment */
+        .appointment {
+            background-color: #e8f5f7;
+        }
+
+        form {
+            background-color: white;
+            max-width: 500px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        label {
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0 20px;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background-color: #087e8b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #05616d;
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+            line-height: 2;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #05616d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .home h2 {
+                font-size: 28px;
+            }
+
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🏥 HEALTHCARE INFORMATION</h1>
+        <p>Your Health, Our Priority</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#tips">Health Tips</a>
+        <a href="#appointment">Appointment</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+    <div class="home" id="home">
+        <h2>Welcome to Our Healthcare Center</h2>
+        <p>Quality Healthcare for a Healthy and Happy Life</p>
+        <a href="#appointment" class="btn">Book Appointment</a>
+    </div>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="title">About Us</h2>
+
+        <p>
+            Our Healthcare Information Website provides useful
+            information about medical services, doctors,
+            health awareness and preventive care.
+            Our goal is to encourage people to maintain
+            a healthy lifestyle and access reliable healthcare.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section id="services">
+        <h2 class="title">Our Medical Services</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <div class="emoji">🩺</div>
+                <h3>General Checkup</h3>
+                <p>Regular health checkups and medical consultations.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">❤️</div>
+                <h3>Cardiology</h3>
+                <p>Heart health information and cardiac care.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">🦷</div>
+                <h3>Dental Care</h3>
+                <p>Information about teeth and oral hygiene.</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">👶</div>
+                <h3>Child Care</h3>
+                <p>Healthcare information for children.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Doctors -->
+    <section class="doctors" id="doctors">
+        <h2 class="title">Our Doctors</h2>
+
+        <div class="services">
+
+            <div class="card">
+                <div class="emoji">👨‍⚕️</div>
+                <h3>Dr. Rahul</h3>
+                <p>General Physician</p>
+                <p>Experience: 10 Years</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">👩‍⚕️</div>
+                <h3>Dr. Priya</h3>
+                <p>Cardiologist</p>
+                <p>Experience: 8 Years</p>
+            </div>
+
+            <div class="card">
+                <div class="emoji">👨‍⚕️</div>
+                <h3>Dr. Arjun</h3>
+                <p>Dentist</p>
+                <p>Experience: 6 Years</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Health Tips -->
+    <section id="tips">
+        <h2 class="title">Healthy Lifestyle Tips</h2>
+
+        <div class="tips">
+
+            <div class="tip">
+                <h3>🥗 Eat Healthy</h3>
+                <p>Eat fruits, vegetables and balanced meals.</p>
+            </div>
+
+            <div class="tip">
+                <h3>💧 Drink Water</h3>
+                <p>Drink enough water throughout the day.</p>
+            </div>
+
+            <div class="tip">
+                <h3>🏃 Exercise Daily</h3>
+                <p>Stay physically active with regular exercise.</p>
+            </div>
+
+            <div class="tip">
+                <h3>😴 Sleep Well</h3>
+                <p>Maintain a regular and healthy sleep schedule.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Appointment -->
+    <section class="appointment" id="appointment">
+        <h2 class="title">Book an Appointment</h2>
+
+        <form action="#" method="post">
+
+            <label>Patient Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number" required>
+
+            <label>Select Department</label>
+            <select required>
+                <option value="">Choose Department</option>
+                <option>General Medicine</option>
+                <option>Cardiology</option>
+                <option>Dental Care</option>
+                <option>Child Care</option>
+            </select>
+
+            <label>Appointment Date</label>
+            <input type="date" required>
+
+            <label>Message</label>
+            <textarea rows="4" placeholder="Enter your message"></textarea>
+
+            <button type="submit">Submit Appointment</button>
+
+        </form>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact">
+        <h2 class="title">Contact Us</h2>
+
+        <p><b>Hospital:</b> Healthcare Center</p>
+        <p><b>Email:</b> healthcare@example.com</p>
+        <p><b>Phone:</b> +91 9876543210</p>
+        <p><b>Address:</b> Andhra Pradesh, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Healthcare Information Website</p>
+        <p>Designed using HTML and CSS</p>
+    </footer>
+
+</body>
+</html>
